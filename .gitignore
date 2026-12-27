@@ -75,13 +75,13 @@ web_modules/
 .parcel-cache
 
 # Next.js build output
-.next
-out
+.next/
+out/
 
 # Nuxt.js build / generate output
-.nuxt
-dist
-.output
+.nuxt/
+dist/
+.output/
 
 # NitroJS
 .nitro/
@@ -155,3 +155,7 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Operating system files
+.DS_Store
+Thumbs.db
